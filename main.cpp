@@ -1,5 +1,5 @@
 // Space Invaders - SDL3 + OpenGL implementation
-// Development state as of 18 September 2024
+// Development state as of 21 September 2025
 // Based on tutorial by Nick Tasios (nicktasios.nl)
 #include "game.h"
 #include "sprites.h"
